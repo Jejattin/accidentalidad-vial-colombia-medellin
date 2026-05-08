@@ -15,11 +15,11 @@ del portal de datos abiertos del gobierno colombiano.
 
 | Indicador | Valor |
 |-----------|-------|
-| Total de accidentes analizados | *Completa con tu resultado* |
-| Hora pico de accidentalidad | *Completa con tu resultado* |
-| Día de la semana más crítico | *Completa con tu resultado* |
-| Zona de mayor incidencia | *Completa con tu resultado* |
-| Gravedad predominante | *Completa con tu resultado* |
+| Total de accidentes analizados | *270,752* |
+| Hora pico de accidentalidad | *17:00h* |
+| Día de la semana más crítico | *Viernes* |
+| Zona de mayor incidencia | *La Candelaria* |
+| Gravedad predominante | *Con heridos* |
 
 ---
 
