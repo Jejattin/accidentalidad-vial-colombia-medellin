@@ -97,10 +97,10 @@ accidentalidad-vial-colombia/
 
 ## 👤 Autor
 
-**Juan [Apellido]**  
+**Juan Jattin**  
 Ingeniero de Sistemas | Data Analyst  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-USUARIO)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/juan-eduardo-jattin-982349191)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Jejattin)
 
 ---
 
